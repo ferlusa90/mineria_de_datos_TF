@@ -34,7 +34,7 @@ El dataset final conserva las mismas columnas originales.
 `data/processed/`: dataset final usado en el analisis.  
 `notebooks/`: desarrollo tecnico por etapa.  
 `app/`: aplicacion Streamlit.  
-`reports/`: informe final en Word.  
+`reports/`: [informe final en PDF](reports/informe_final.pdf).\
 `logs/`: registro ETL con pasos, evidencia e impacto de la limpieza.
 `requirements.txt`: librerias necesarias para ejecutar el proyecto.
 

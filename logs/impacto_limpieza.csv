@@ -1,0 +1,7 @@
+variable,count,mean,median,max,faltantes,etapa
+monthly_watch_time_mins,7761.000000,1106.437469,759.600000,99999.000000,239.000000,antes_imputacion
+customer_support_tickets,7971.000000,1.830636,1.000000,150.000000,29.000000,antes_imputacion
+monthly_watch_time_mins,8000.000000,1103.425031,772.450000,99999.000000,0.000000,despues_imputacion
+customer_support_tickets,8000.000000,1.827625,1.000000,150.000000,0.000000,despues_imputacion
+monthly_watch_time_mins,8000.000000,809.026996,772.450000,3628.429000,0.000000,despues_limite_p99
+customer_support_tickets,8000.000000,0.836375,1.000000,5.000000,0.000000,despues_limite_p99

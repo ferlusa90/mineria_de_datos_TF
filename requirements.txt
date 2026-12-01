@@ -1,20 +1,19 @@
-# Manejo y transformacion de datos.
-pandas
-numpy
+# Python 3.13
+# Datos, modelos y gráficos
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.7.0
+matplotlib==3.10.3
+seaborn==0.13.2
 
-# Visualizacion estatica usada en notebooks.
-matplotlib
-seaborn
+# Aplicación
+plotly==6.1.0
+streamlit==1.63.0
+starlette==1.6.0
 
-# Escalamiento y PCA.
-scikit-learn
-
-# Visualizaciones interactivas en Streamlit.
-plotly
-streamlit
-starlette>=0.40.0
-
-# Generacion del informe PDF y notebooks reproducibles.
-reportlab
-nbformat
-nbclient
+# Ejecución de notebooks e informe
+ipykernel==6.29.5
+jupyter-client==8.6.3
+nbclient==0.10.4
+nbformat==5.10.4
+reportlab==4.5.1

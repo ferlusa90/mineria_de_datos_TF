@@ -90,7 +90,8 @@ fig1.update_layout(template="plotly_white", showlegend=False, yaxis_tickformat="
 with st.container(border=True):
     st.plotly_chart(fig1, use_container_width=True)
     st.caption(
-        "La varianza explicada indica cuánta información resume cada componente. Si una componente explica poco, se interpreta con prudencia."
+        f"PC1 y PC2 conservan {varianza.loc[1, 'varianza_acumulada']:.1%} de la varianza. "
+        "Los tres ejes tienen aportes similares. La vista en dos dimensiones omite el tercero."
     )
 
 pc_df = pd.DataFrame(pcs[:, :2], columns=["PC1", "PC2"])
@@ -109,5 +110,5 @@ fig2.update_layout(template="plotly_white")
 with st.container(border=True):
     st.plotly_chart(fig2, use_container_width=True)
     st.caption(
-        "La proyección muestra si los planes tienden a juntarse en el espacio numérico. Si los colores se mezclan, edad, consumo y soporte no separan tan claramente a los planes."
+        "Los planes se superponen en esta proyección. Para comparar consumo o soporte por plan, consultá las variables originales en el EDA."
     )

@@ -1,142 +1,69 @@
-# Proyecto Integrador - Mineria de Datos 1
+# Minería de Datos en Streaming
 
-## Informacion general
-En este proyecto revise usuarios de una plataforma de streaming usando un dataset con problemas de calidad. El recorrido va desde la inspeccion inicial hasta la limpieza, el EDA, PCA, Streamlit y el informe final.
+**¿Cómo se relacionan el plan, el tiempo de visualización y los tickets de soporte?** Este proyecto académico de Fernando Sánchez Luna analiza una muestra de usuarios de streaming. El recorrido incluye diagnóstico, limpieza, análisis exploratorio, PCA y visualización interactiva.
 
-La idea fue trabajar como lo haria un analista de datos junior: primero miro que problema hay, despues aplico una regla concreta y al final controlo si el cambio tuvo sentido.
+[Demo en Streamlit](https://mineriadedatostf-a4hvlnmrwzjjvazcprcx7q.streamlit.app/) · [Informe académico en PDF](reports/informe_final.pdf) · [Notebooks y metodología](notebooks) · [Diccionario y procedencia](docs/datos.md)
 
-Repositorio GitHub: [ferlusa90/mineria_de_datos_TF](https://github.com/ferlusa90/mineria_de_datos_TF)  
-Aplicacion Streamlit: [mineriadedatostf-a4hvlnmrwzjjvazcprcx7q.streamlit.app](https://mineriadedatostf-a4hvlnmrwzjjvazcprcx7q.streamlit.app/)
+![Captura de Streamlit con navegación entre Dataset, EDA, PCA y Conclusiones](docs/figuras/streamlit.png)
 
-Integrante: Sanchez Luna Fernando Emmanuel  
-Comision: ITSE NODO TARDE  
-Fecha: 28/06/2026
+## Tres hallazgos
 
-## Objetivo del proyecto
-Comprender la estructura y calidad inicial del dataset.  
-Preparar una base confiable sin modificar el archivo original.  
-Mostrar el codigo usado para detectar problemas antes de corregirlos.  
-Analizar patrones de consumo, soporte y preferencias de contenido.  
-Comparar perfiles por plan, pais, edad y genero favorito.  
-Aplicar escalamiento y PCA sobre variables numericas.  
-Dejar explicados los resultados de una forma clara y reproducible.
+### 1. La limpieza conservó el 98,04 % de los registros
 
-## Dataset
-El archivo original es `streaming_users_dirty.json`.  
-Cada fila representa un usuario de una plataforma de streaming.  
-Las variables incluyen edad, plan, pais, genero favorito, consumo mensual, ultimo login y tickets de soporte.  
-La base original queda preservada en `data/raw/`.  
-La base procesada queda en `data/processed/`.  
-El dataset final conserva las mismas columnas originales.
+La base pasó de **8.160 a 8.000 filas**. Se eliminaron 126 filas idénticas y 34 registros adicionales con ID repetido. La salida quedó sin nulos, filas duplicadas ni IDs repetidos. La ausencia de nulos refleja en parte el uso de imputaciones. [Registro ETL](logs/pipeline_log.csv) · [Notebook de limpieza](notebooks/02_calidad_y_limpieza.ipynb)
 
-## Estructura del repositorio
-`data/raw/`: dataset original sin modificaciones.  
-`data/processed/`: dataset final usado en el analisis.  
-`notebooks/`: desarrollo tecnico por etapa.  
-`app/`: aplicacion Streamlit.  
-`reports/`: [informe final en PDF](reports/informe_final.pdf).\
-`logs/`: registro ETL con pasos, evidencia e impacto de la limpieza.
-`requirements.txt`: librerias necesarias para ejecutar el proyecto.
+![Registros conservados y evolución de las celdas vacías](docs/figuras/calidad.png)
 
-## Preparacion y calidad de datos
-El notebook principal de limpieza es `notebooks/02_calidad_y_limpieza.ipynb`.
+### 2. El consumo cambia por plan; el soporte medio es parecido
 
-Deje la limpieza ordenada con esta secuencia de trabajo:
+La mediana mensual fue **554 minutos en Básico, 841 en Estándar y 1.124 en Premium**. El promedio de tickets quedó entre **0,82 y 0,85 por usuario**. Las diferencias de consumo son descriptivas: los grupos tienen tamaños distintos, incluyen valores imputados y no se ajustaron por otros factores. El intervalo de observación de los tickets no está documentado. [Tabla por plan](docs/figuras/planes.csv) · [Notebook de análisis exploratorio](notebooks/03_eda.ipynb)
 
-1. Diagnosticar el problema.
-2. Mostrar codigo de inspeccion.
-3. Aplicar una regla de limpieza.
-4. Registrar el impacto en `logs/pipeline_log.csv`.
-5. Controlar que el resultado final no tenga nulos ni duplicados.
+![Mediana de minutos y media de tickets por plan, con cantidad de usuarios](docs/figuras/planes.png)
 
-Ejemplo: antes de eliminar duplicados se ejecuta codigo para ver cuantas filas estan repetidas:
+### 3. Dos componentes retienen el 66,94 % de la varianza
 
-```python
-duplicados_exactos = raw[raw.duplicated(keep=False)]
-user_id_repetidos = raw[raw.duplicated("user_id", keep=False)]
+La proyección bidimensional combina edad, minutos y tickets estandarizados en dos ejes. Facilita comparar visualmente los perfiles. Deja fuera el **33,06 %** que aporta el tercer eje y muestra planes superpuestos. Para contrastar métricas por plan, conviene consultar las distribuciones del EDA. [Varianza por componente](docs/figuras/pca.csv) · [Proyección y cargas en el notebook](notebooks/04_pca.ipynb)
 
-print(raw.duplicated().sum())
-print(raw.duplicated("user_id").sum())
-user_id_repetidos.sort_values("user_id").head(20)
-```
+![Aporte similar de PC1, PC2 y PC3 a la varianza](docs/figuras/pca.png)
 
-Luego se eliminan duplicados exactos porque no agregan informacion nueva. Para `user_id` repetidos no borre al azar: use un criterio de calidad para quedarme con una sola fila por usuario.
+## Efecto de imputar y limitar extremos
 
-1. Fecha de login valida y no futura.
-2. Consumo mensual plausible.
-3. Consumo mas cercano al consumo tipico.
-4. Login mas reciente.
-5. Mayor completitud de campos.
+Para comparar las reglas sobre la misma base deduplicada, se midieron tres etapas. Los promedios de la primera etapa se calculan con los valores disponibles de cada variable. Después de imputar y limitar al P99, se calculan sobre los 8.000 usuarios.
 
-Para detectar valores sospechosos antes de limpiar se usaron reglas reproducibles:
+| Indicador | Antes de imputar | Tras imputar | Tras aplicar P99 |
+|---|---:|---:|---:|
+| Media de minutos al mes | 1.106,44 | 1.103,43 | 809,03 |
+| Mediana de minutos al mes | 759,60 | 772,45 | 772,45 |
+| Media de tickets por usuario | 1,831 | 1,828 | 0,836 |
+| Mediana de tickets por usuario | 1 | 1 | 1 |
 
-```python
-edad_q1 = raw["age"].quantile(0.25)
-edad_q3 = raw["age"].quantile(0.75)
-edad_iqr = edad_q3 - edad_q1
-edad_umbral_iqr_sup = edad_q3 + 1.5 * edad_iqr
+El recorte de extremos redujo las medias mucho más que la imputación. La estabilidad de las medianas después del recorte ayuda a distinguir el comportamiento típico de la cola. Los tickets pasaron de un máximo observado de 150 a un límite de 5; esa decisión afecta especialmente cualquier interpretación sobre usuarios con mucho contacto de soporte. [Datos del comparativo](logs/impacto_limpieza.csv)
 
-tickets_q1 = raw["customer_support_tickets"].quantile(0.25)
-tickets_q3 = raw["customer_support_tickets"].quantile(0.75)
-tickets_iqr = tickets_q3 - tickets_q1
-tickets_umbral_sospechoso = tickets_q3 + 1.5 * tickets_iqr
+## Reproducir el trabajo
 
-cap_tickets = df["customer_support_tickets"].quantile(0.99)
-```
-
-Tambien unifique categorias que significaban lo mismo, pase valores imposibles a nulos, impute faltantes con medianas/modas y limite extremos superiores para que no pesaran demasiado. No use umbrales al tanteo: en tickets primero mire el IQR para detectar valores sospechosos y despues use el percentil 99 sobre la base ya depurada; en edad use el rango 13 a 100 porque fuera de eso habia valores poco creibles para este caso. Los faltantes los trate mas cerca de MAR que de MCAR, porque use datos observados como plan y pais en vez de asumir que faltaban por puro azar.
-
-Resultado final:
-
-- Filas originales: 8160.
-- Filas finales: 8000.
-- Nulos finales: 0.
-- Duplicados exactos finales: 0.
-- `user_id` repetidos finales: 0.
-- Retencion final: 98.04%.
-
-## Resumen del analisis exploratorio
-El consumo mensual muestra una concentracion central y una cola de usuarios intensivos.  
-La edad por si sola no alcanza para explicar completamente el consumo.  
-El analisis por plan y soporte muestra diferencias de uso y posibles puntos de friccion.
-El cruce entre edad, consumo y genero favorito ayuda a leer mejor los perfiles de usuarios.
-Las visualizaciones tienen interpretaciones asociadas en `notebooks/03_eda.ipynb` y en Streamlit.
-
-## Reduccion de dimensionalidad
-PCA se aplico sobre `age`, `monthly_watch_time_mins` y `customer_support_tickets`.  
-Antes de PCA se uso estandarizacion Z-score con `StandardScaler`.  
-El escalamiento fue necesario porque las variables tienen unidades distintas.  
-La matriz escalada se uso solo para el analisis, no se guardo como columnas nuevas.  
-Los resultados e interpretaciones estan en `notebooks/04_pca.ipynb`.
-
-## Visualizacion interactiva
-La aplicacion esta en `app/`.  
-Archivo principal: `app/Home.py`.  
-Repositorio GitHub: [ferlusa90/mineria_de_datos_TF](https://github.com/ferlusa90/mineria_de_datos_TF)  
-Enlace Streamlit Cloud: [mineriadedatostf-a4hvlnmrwzjjvazcprcx7q.streamlit.app](https://mineriadedatostf-a4hvlnmrwzjjvazcprcx7q.streamlit.app/)
-
-La pagina Dataset de Streamlit incluye diagnostico inicial, logica de limpieza y fragmentos de codigo para que se entienda que se hizo y por que.
-
-## Como ejecutar localmente
-Instalar dependencias:
+Probado con **Python 3.13.5**. Desde la raíz del repositorio, instalá las dependencias en un entorno virtual y ejecutá:
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
 ```
 
-Ejecutar la aplicacion:
+Activá el entorno con `.venv\Scripts\Activate.ps1` en PowerShell o `source .venv/bin/activate` en macOS/Linux. Luego ejecutá:
 
 ```bash
-streamlit run app/Home.py
+python -m pip install -r requirements.txt
+python scripts/reproducir.py
 ```
 
-Revisar notebooks: abrir la carpeta `notebooks/` y ejecutar los archivos en orden del 01 al 05.
+El script ejecuta los cinco notebooks en orden, regenera los datos procesados, los registros y los gráficos del README, y comprueba las filas, el esquema, los faltantes y los duplicados. El JSON original se conserva. Para abrir la aplicación local:
 
-## Conclusiones
-La limpieza fue necesaria para evitar decisiones basadas en ruido.  
-La base final queda sin nulos, sin duplicados y con la estructura original preservada.
-El consumo mensual, el soporte y las preferencias de genero ayudan a describir perfiles de usuario.
-PCA ayuda a resumir variables numericas, pero no reemplaza la interpretacion del EDA.  
-Las conclusiones son descriptivas y quedan limitadas por las variables disponibles.
+```bash
+python -m streamlit run app/Home.py
+```
 
-Si tuviera que resumir el criterio de trabajo en una sola idea, diria que no borre ni impute nada "porque si": primero mire el problema, despues escribi la regla y recien ahi limpie. Cada umbral queda apoyado en codigo, estadistica descriptiva o una regla explicada.
+## Cómo se tomaron las decisiones de limpieza
+
+- Para IDs repetidos, se priorizó la calidad del registro según la validez de la fecha, la plausibilidad y cercanía al consumo típico, la recencia y la completitud.
+- Se unificaron categorías y se marcaron valores imposibles. La edad y el consumo se imputaron con medianas por plan y país cuando estaban disponibles. El notebook documenta las reglas para tickets, fecha y género favorito.
+- Los formatos de fecha y el criterio para fechas ambiguas están especificados. Se registran las decisiones y sus resultados en el [log de limpieza](logs/pipeline_log.csv).
+
+El [diccionario de datos](docs/datos.md) documenta el archivo y su trazabilidad. La fuente anterior a la entrega académica, su licencia y el carácter real o sintético de los registros no están confirmados. Las conclusiones se limitan a esta muestra.

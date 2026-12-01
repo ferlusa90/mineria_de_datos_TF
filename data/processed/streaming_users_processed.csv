@@ -63,7 +63,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10061,47,Basico,824.5,Colombia,Drama,2025-11-25,1
 10062,15,Basico,280.3,Uruguay,Thriller,2018-10-12,2
 10063,35,Estandar,935.6,Chile,Romance,2018-07-07,0
-10064,36,Estandar,592.5,Brasil,Thriller,2025-01-06,2
+10064,36,Estandar,592.5,Brasil,Thriller,2025-06-01,2
 10065,37,Estandar,1386.1,Peru,Thriller,2020-07-22,3
 10066,16,Basico,427.3,Mexico,Accion,2021-03-31,0
 10067,15,Estandar,875.3,Brasil,Drama,2018-11-23,1
@@ -218,7 +218,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10216,30,Basico,405.7,Argentina,Romance,2022-11-30,0
 10217,36,Estandar,563.7,Uruguay,Crimen,2023-10-21,1
 10218,34,Basico,678.0,Mexico,Comedia,2023-01-24,0
-10219,21,Basico,579.4,Uruguay,Comedia,2019-11-05,0
+10219,21,Basico,579.4,Uruguay,Comedia,2019-05-11,0
 10220,37,Basico,341.8,Brasil,Romance,2020-10-12,0
 10221,44,Premium,1308.6,Chile,Accion,2020-07-09,1
 10222,36,Basico,886.2,Argentina,Accion,2018-09-20,3
@@ -260,7 +260,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10258,42,Estandar,888.5,Brasil,Accion,2022-11-01,0
 10259,21,Premium,1246.6,Colombia,Crimen,2021-12-22,0
 10260,24,Estandar,962.5,Uruguay,Drama,2022-10-01,0
-10261,36,Premium,839.8,Uruguay,Comedia,2022-08-11,0
+10261,36,Premium,839.8,Uruguay,Comedia,2022-11-08,0
 10262,34,Basico,476.2,Peru,Documental,2023-03-28,1
 10263,33,Estandar,376.3,Peru,Romance,2018-08-10,1
 10264,26,Estandar,753.2,Uruguay,Drama,2025-07-21,2
@@ -342,7 +342,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10340,28,Premium,1390.2,Chile,Documental,2020-10-05,1
 10341,44,Basico,381.4,Peru,Thriller,2024-06-29,0
 10342,38,Basico,3628.4,Colombia,Drama,2024-09-01,0
-10343,13,Estandar,755.2,Mexico,Drama,2018-12-06,0
+10343,13,Estandar,755.2,Mexico,Drama,2018-06-12,0
 10344,45,Premium,1123.6,Peru,Romance,2024-12-11,0
 10345,42,Basico,342.2,Mexico,Accion,2018-12-02,2
 10346,22,Basico,626.3,Brasil,Drama,2022-09-14,3
@@ -520,7 +520,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10518,35,Estandar,812.3,Argentina,Romance,2018-07-01,1
 10519,40,Estandar,981.9,Colombia,Comedia,2025-12-13,0
 10520,53,Basico,340.2,Mexico,Drama,2022-11-22,0
-10521,29,Premium,700.2,Uruguay,Documental,2018-07-01,0
+10521,29,Premium,700.2,Uruguay,Documental,2018-01-07,0
 10522,36,Basico,396.6,Chile,Romance,2023-10-31,2
 10523,20,Premium,1434.9,Colombia,Crimen,2024-01-15,0
 10524,24,Estandar,654.9,Brasil,Documental,2025-09-14,1
@@ -697,7 +697,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10695,17,Estandar,529.0,Mexico,Romance,2018-04-29,2
 10696,42,Basico,159.1,Mexico,Crimen,2022-05-12,0
 10697,31,Basico,15.7,Mexico,Accion,2021-10-08,0
-10698,27,Basico,1037.4,Brasil,Crimen,2025-02-07,0
+10698,27,Basico,1037.4,Brasil,Crimen,2025-07-02,0
 10699,41,Basico,466.4,Uruguay,Drama,2025-08-13,0
 10700,24,Premium,594.4,Brasil,Comedia,2022-07-15,0
 10701,25,Basico,450.4,Brasil,Documental,2019-11-08,0
@@ -862,7 +862,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10860,37,Basico,804.7,Argentina,Crimen,2021-04-20,1
 10861,43,Basico,352.4,Chile,Accion,2020-06-26,0
 10862,33,Basico,907.2,Peru,Comedia,2022-07-15,0
-10863,36,Estandar,564.1,Chile,Accion,2025-10-04,1
+10863,36,Estandar,564.1,Chile,Accion,2025-04-10,1
 10864,32,Basico,821.7,Uruguay,Crimen,2020-09-23,0
 10865,26,Basico,420.6,Colombia,Crimen,2021-06-08,3
 10866,37,Basico,379.5,Brasil,Comedia,2025-06-12,0
@@ -956,7 +956,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10954,33,Premium,1227.2,Chile,Accion,2023-01-20,0
 10955,46,Premium,1119.3,Uruguay,Accion,2022-12-19,1
 10956,34,Basico,1026.7,Uruguay,Romance,2021-05-02,0
-10957,50,Estandar,640.8,Chile,Thriller,2024-07-08,0
+10957,50,Estandar,640.8,Chile,Thriller,2024-08-07,0
 10958,31,Premium,867.8,Peru,Documental,2022-10-23,1
 10959,24,Premium,1058.2,Brasil,Comedia,2021-06-04,0
 10960,13,Estandar,1665.7,Mexico,Documental,2024-05-18,1
@@ -987,7 +987,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 10985,32,Estandar,1031.4,Argentina,Drama,2020-08-06,0
 10986,37,Estandar,1420.4,Chile,Accion,2021-03-26,1
 10987,31,Basico,114.8,Mexico,Crimen,2025-12-05,1
-10988,39,Premium,1297.6,Brasil,Documental,2021-04-03,1
+10988,39,Premium,1297.6,Brasil,Documental,2021-03-04,1
 10989,30,Basico,1027.1,Argentina,Drama,2025-11-19,1
 10990,39,Premium,1022.5,Chile,Crimen,2023-02-03,1
 10991,40,Estandar,1229.7,Argentina,Thriller,2022-02-14,2
@@ -1191,7 +1191,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11189,41,Estandar,1083.1,Uruguay,Crimen,2023-02-15,1
 11190,29,Estandar,885.0,Brasil,Crimen,2018-03-04,1
 11191,44,Estandar,420.1,Brasil,Romance,2019-08-14,1
-11192,34,Premium,1255.9,Argentina,Documental,2022-08-07,0
+11192,34,Premium,1255.9,Argentina,Documental,2022-07-08,0
 11193,37,Basico,503.8,Uruguay,Documental,2025-05-05,1
 11194,13,Basico,548.1,Uruguay,Accion,2019-09-25,1
 11195,26,Premium,1287.1,Mexico,Romance,2018-11-03,0
@@ -1212,7 +1212,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11210,34,Estandar,857.0,Chile,Accion,2023-06-22,0
 11211,33,Basico,768.7,Colombia,Crimen,2024-01-26,0
 11212,49,Basico,1256.9,Uruguay,Comedia,2018-05-28,2
-11213,24,Basico,271.4,Brasil,Drama,2024-04-12,1
+11213,24,Basico,271.4,Brasil,Drama,2024-12-04,1
 11214,34,Premium,621.1,Chile,Drama,2018-10-08,0
 11215,29,Estandar,834.9,Peru,Crimen,2020-08-19,1
 11216,27,Estandar,915.2,Chile,Drama,2025-01-29,1
@@ -1247,7 +1247,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11245,46,Basico,838.5,Mexico,Crimen,2019-11-28,1
 11246,26,Premium,1104.8,Chile,Romance,2019-12-19,0
 11247,31,Estandar,1237.9,Mexico,Thriller,2018-11-20,2
-11248,24,Premium,1126.1,Chile,Romance,2024-01-11,2
+11248,24,Premium,1126.1,Chile,Romance,2024-11-01,2
 11249,28,Premium,697.9,Brasil,Crimen,2022-04-16,1
 11250,49,Basico,3628.4,Brasil,Drama,2024-12-13,1
 11251,42,Basico,407.7,Uruguay,Romance,2025-08-30,1
@@ -1262,7 +1262,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11260,28,Basico,650.7,Chile,Comedia,2023-02-26,1
 11261,33,Basico,712.9,Chile,Crimen,2020-11-11,1
 11262,13,Estandar,782.4,Argentina,Thriller,2025-06-24,2
-11263,25,Basico,451.0,Argentina,Crimen,2018-02-08,0
+11263,25,Basico,451.0,Argentina,Crimen,2018-08-02,0
 11264,66,Estandar,1108.3,Colombia,Crimen,2023-03-21,1
 11265,45,Estandar,357.9,Mexico,Comedia,2021-03-24,1
 11266,28,Estandar,819.6,Brasil,Comedia,2025-08-07,0
@@ -1652,7 +1652,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11650,32,Estandar,1076.4,Chile,Crimen,2022-12-16,1
 11651,59,Basico,126.0,Chile,Accion,2022-08-24,1
 11652,33,Basico,579.7,Uruguay,Romance,2021-01-23,0
-11653,39,Estandar,953.9,Peru,Romance,2020-01-06,1
+11653,39,Estandar,953.9,Peru,Romance,2020-06-01,1
 11654,34,Premium,1026.0,Colombia,Comedia,2023-09-30,1
 11655,26,Estandar,1087.1,Chile,Comedia,2019-04-12,1
 11656,35,Premium,1212.4,Uruguay,Romance,2021-11-14,1
@@ -1714,7 +1714,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 11712,37,Basico,652.5,Chile,Comedia,2022-02-14,0
 11713,35,Estandar,178.1,Brasil,Thriller,2021-08-23,2
 11714,53,Basico,653.4,Peru,Thriller,2019-12-05,0
-11715,37,Basico,0.0,Colombia,Thriller,2024-12-06,1
+11715,37,Basico,0.0,Colombia,Thriller,2024-06-12,1
 11716,36,Estandar,736.9,Peru,Drama,2023-02-28,1
 11717,36,Premium,682.8,Colombia,Crimen,2025-09-25,2
 11718,38,Basico,700.4,Colombia,Documental,2022-01-22,0
@@ -2190,7 +2190,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12188,32,Basico,593.9,Peru,Thriller,2024-04-19,0
 12189,46,Premium,1325.5,Peru,Crimen,2019-04-28,1
 12190,37,Basico,569.2,Chile,Accion,2020-12-08,2
-12191,13,Estandar,748.4,Mexico,Documental,2020-02-12,1
+12191,13,Estandar,748.4,Mexico,Documental,2020-12-02,1
 12192,36,Basico,53.5,Peru,Drama,2022-02-14,2
 12193,18,Basico,303.5,Mexico,Crimen,2023-01-02,1
 12194,20,Estandar,874.3,Uruguay,Drama,2022-02-14,2
@@ -2358,7 +2358,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12356,14,Estandar,1254.8,Argentina,Accion,2020-12-31,1
 12357,21,Basico,396.7,Chile,Romance,2023-01-16,0
 12358,44,Basico,0.0,Colombia,Drama,2020-10-12,0
-12359,39,Basico,544.0,Brasil,Accion,2019-01-08,0
+12359,39,Basico,544.0,Brasil,Accion,2019-08-01,0
 12360,43,Basico,208.8,Brasil,Crimen,2019-02-01,0
 12361,27,Estandar,1146.6,Argentina,Drama,2018-07-27,1
 12362,13,Basico,755.1,Chile,Comedia,2021-04-03,0
@@ -2381,7 +2381,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12379,29,Estandar,1074.3,Mexico,Documental,2018-04-05,0
 12380,28,Basico,0.0,Chile,Romance,2019-01-04,1
 12381,38,Estandar,901.9,Uruguay,Thriller,2022-05-30,0
-12382,29,Estandar,1075.6,Mexico,Accion,2023-02-09,1
+12382,29,Estandar,1075.6,Mexico,Accion,2023-09-02,1
 12383,25,Estandar,822.5,Uruguay,Documental,2023-02-16,1
 12384,33,Estandar,867.4,Uruguay,Crimen,2020-09-13,1
 12385,13,Basico,444.5,Chile,Documental,2020-05-31,1
@@ -2402,7 +2402,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12400,35,Estandar,933.9,Chile,Accion,2022-11-01,0
 12401,51,Estandar,3346.5,Argentina,Thriller,2019-07-03,2
 12402,33,Basico,0.0,Argentina,Accion,2020-12-19,1
-12403,44,Basico,839.6,Brasil,Documental,2022-02-07,5
+12403,44,Basico,839.6,Brasil,Documental,2022-07-02,5
 12404,37,Estandar,464.6,Argentina,Thriller,2022-02-14,3
 12405,36,Basico,96.4,Uruguay,Drama,2022-02-07,0
 12406,23,Basico,473.3,Mexico,Comedia,2018-07-05,1
@@ -2740,7 +2740,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12738,18,Basico,147.3,Mexico,Comedia,2023-09-02,0
 12739,37,Basico,418.7,Brasil,Romance,2020-04-08,0
 12740,48,Estandar,865.3,Mexico,Crimen,2024-06-03,0
-12741,25,Estandar,801.2,Argentina,Accion,2024-08-01,0
+12741,25,Estandar,801.2,Argentina,Accion,2024-01-08,0
 12742,56,Estandar,876.0,Uruguay,Thriller,2019-09-06,0
 12743,28,Basico,867.1,Peru,Accion,2019-11-05,0
 12744,30,Estandar,557.3,Uruguay,Crimen,2021-09-05,1
@@ -2770,7 +2770,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12768,42,Basico,610.4,Uruguay,Drama,2022-06-10,0
 12769,44,Basico,561.0,Peru,Drama,2020-11-08,2
 12770,19,Estandar,496.9,Peru,Romance,2018-01-13,1
-12771,28,Estandar,1220.5,Colombia,Documental,2020-06-11,2
+12771,28,Estandar,1220.5,Colombia,Documental,2020-11-06,2
 12772,18,Estandar,1316.8,Colombia,Thriller,2024-06-26,0
 12773,24,Estandar,319.5,Mexico,Drama,2018-10-27,0
 12774,36,Basico,1059.5,Uruguay,Drama,2018-07-05,1
@@ -2815,7 +2815,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12813,55,Basico,770.5,Argentina,Accion,2023-03-12,0
 12814,37,Basico,361.8,Uruguay,Drama,2025-07-21,0
 12815,18,Estandar,704.6,Brasil,Romance,2024-02-09,0
-12816,19,Estandar,640.9,Uruguay,Crimen,2022-10-04,0
+12816,19,Estandar,640.9,Uruguay,Crimen,2022-04-10,0
 12817,20,Basico,834.0,Uruguay,Drama,2023-12-19,1
 12818,33,Basico,591.3,Brasil,Accion,2022-04-03,3
 12819,40,Estandar,828.4,Mexico,Documental,2020-07-29,0
@@ -2909,7 +2909,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12907,54,Premium,1382.2,Chile,Thriller,2019-07-04,2
 12908,13,Basico,6.0,Chile,Thriller,2022-05-10,1
 12909,39,Basico,586.6,Uruguay,Accion,2020-09-21,1
-12910,26,Basico,430.9,Chile,Thriller,2020-11-10,1
+12910,26,Basico,430.9,Chile,Thriller,2020-10-11,1
 12911,45,Estandar,808.5,Brasil,Romance,2020-04-12,3
 12912,35,Basico,865.1,Argentina,Crimen,2021-09-14,2
 12913,40,Basico,508.4,Mexico,Accion,2025-04-02,2
@@ -2950,7 +2950,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12948,37,Estandar,627.7,Colombia,Thriller,2020-09-07,0
 12949,22,Basico,478.0,Chile,Romance,2024-03-11,0
 12950,33,Basico,835.9,Chile,Thriller,2021-08-10,0
-12951,44,Basico,961.1,Mexico,Comedia,2021-05-03,1
+12951,44,Basico,961.1,Mexico,Comedia,2021-03-05,1
 12952,34,Estandar,1115.4,Colombia,Thriller,2022-04-09,0
 12953,32,Basico,586.3,Brasil,Thriller,2023-03-25,0
 12954,38,Basico,589.8,Uruguay,Thriller,2023-12-26,1
@@ -2962,7 +2962,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 12960,34,Estandar,1074.9,Brasil,Comedia,2023-10-02,4
 12961,21,Basico,602.6,Chile,Romance,2023-07-30,1
 12962,34,Estandar,1110.4,Peru,Romance,2023-03-24,0
-12963,22,Basico,349.1,Chile,Romance,2019-08-02,0
+12963,22,Basico,349.1,Chile,Romance,2019-02-08,0
 12964,17,Basico,699.5,Mexico,Drama,2023-04-08,0
 12965,26,Estandar,794.0,Colombia,Thriller,2021-08-04,1
 12966,18,Basico,491.0,Mexico,Thriller,2020-04-12,0
@@ -3049,7 +3049,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13047,37,Estandar,842.7,Uruguay,Romance,2025-10-29,1
 13048,28,Estandar,1512.8,Uruguay,Accion,2025-07-23,1
 13049,29,Premium,1420.1,Mexico,Accion,2022-10-30,1
-13050,24,Basico,725.7,Peru,Crimen,2020-05-01,0
+13050,24,Basico,725.7,Peru,Crimen,2020-01-05,0
 13051,28,Estandar,0.0,Argentina,Romance,2019-03-15,0
 13052,24,Estandar,791.4,Peru,Thriller,2019-01-30,0
 13053,17,Basico,182.6,Brasil,Drama,2023-11-18,0
@@ -3289,7 +3289,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13287,14,Basico,628.0,Mexico,Drama,2020-05-08,0
 13288,38,Basico,553.0,Brasil,Documental,2022-12-01,2
 13289,27,Estandar,932.8,Brasil,Thriller,2021-04-08,1
-13290,39,Estandar,484.7,Brasil,Romance,2025-08-10,0
+13290,39,Estandar,484.7,Brasil,Romance,2025-10-08,0
 13291,60,Basico,2681.2,Mexico,Crimen,2018-10-11,0
 13292,43,Premium,1113.2,Brasil,Crimen,2022-08-03,2
 13293,31,Premium,1018.5,Argentina,Crimen,2025-07-19,0
@@ -3312,7 +3312,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13310,46,Premium,1089.5,Chile,Drama,2023-12-29,3
 13311,29,Basico,306.8,Argentina,Drama,2023-09-07,2
 13312,22,Basico,441.0,Brasil,Accion,2025-10-04,0
-13313,29,Basico,90.1,Chile,Comedia,2022-10-09,0
+13313,29,Basico,90.1,Chile,Comedia,2022-09-10,0
 13314,37,Premium,1469.4,Chile,Accion,2024-02-05,2
 13315,26,Premium,1126.1,Chile,Romance,2018-05-31,0
 13316,36,Estandar,1456.6,Colombia,Documental,2022-01-12,1
@@ -3416,7 +3416,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13414,59,Basico,184.8,Colombia,Accion,2023-01-16,1
 13415,33,Premium,1136.7,Brasil,Romance,2024-08-22,1
 13416,41,Basico,620.2,Colombia,Romance,2022-02-14,2
-13417,25,Premium,1081.0,Chile,Drama,2022-05-12,1
+13417,25,Premium,1081.0,Chile,Drama,2022-12-05,1
 13418,23,Basico,493.3,Brasil,Documental,2018-01-19,0
 13419,29,Estandar,966.6,Peru,Romance,2025-11-26,1
 13420,41,Estandar,715.7,Argentina,Crimen,2020-05-29,2
@@ -3433,7 +3433,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13431,33,Estandar,505.4,Brasil,Comedia,2020-03-18,1
 13432,20,Estandar,755.4,Colombia,Crimen,2023-02-18,0
 13433,33,Estandar,396.6,Chile,Comedia,2019-04-12,0
-13434,31,Estandar,1015.2,Chile,Romance,2020-12-10,0
+13434,31,Estandar,1015.2,Chile,Romance,2020-10-12,0
 13435,39,Premium,1401.4,Peru,Crimen,2025-07-10,2
 13436,27,Basico,339.6,Chile,Drama,2023-06-28,1
 13437,52,Basico,103.0,Argentina,Documental,2023-12-02,0
@@ -3511,7 +3511,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13509,44,Basico,160.6,Uruguay,Drama,2023-06-25,0
 13510,27,Basico,783.4,Peru,Comedia,2019-11-17,1
 13511,32,Estandar,455.6,Argentina,Documental,2018-12-05,4
-13512,32,Premium,1368.0,Argentina,Drama,2024-05-04,3
+13512,32,Premium,1368.0,Argentina,Drama,2024-04-05,3
 13513,13,Basico,830.6,Argentina,Accion,2018-05-07,1
 13514,27,Estandar,875.2,Argentina,Romance,2020-06-22,1
 13515,25,Premium,1156.7,Mexico,Thriller,2021-04-11,0
@@ -3526,7 +3526,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13524,55,Basico,294.8,Colombia,Drama,2023-07-22,1
 13525,41,Premium,839.8,Colombia,Romance,2024-03-01,0
 13526,46,Basico,1037.8,Mexico,Accion,2023-09-24,0
-13527,30,Premium,1168.3,Argentina,Documental,2019-04-09,2
+13527,30,Premium,1168.3,Argentina,Documental,2019-09-04,2
 13528,25,Basico,571.4,Uruguay,Romance,2024-06-03,0
 13529,35,Premium,1354.1,Brasil,Crimen,2019-04-13,0
 13530,44,Basico,555.6,Brasil,Crimen,2021-01-02,1
@@ -3568,7 +3568,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13566,37,Premium,1243.6,Colombia,Comedia,2021-12-07,0
 13567,25,Estandar,716.7,Mexico,Romance,2023-12-21,1
 13568,18,Basico,755.5,Chile,Crimen,2021-02-25,0
-13569,46,Basico,580.2,Mexico,Documental,2024-09-10,1
+13569,46,Basico,580.2,Mexico,Documental,2024-10-09,1
 13570,42,Estandar,975.9,Colombia,Thriller,2024-01-16,2
 13571,48,Basico,0.0,Colombia,Comedia,2019-11-21,0
 13572,34,Estandar,1253.9,Uruguay,Accion,2021-08-18,1
@@ -3596,7 +3596,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13594,23,Estandar,1023.8,Colombia,Drama,2025-08-01,1
 13595,36,Basico,886.7,Uruguay,Thriller,2022-05-28,2
 13596,44,Basico,447.1,Mexico,Crimen,2023-06-28,3
-13597,39,Estandar,430.6,Chile,Comedia,2019-06-08,2
+13597,39,Estandar,430.6,Chile,Comedia,2019-08-06,2
 13598,31,Estandar,791.6,Chile,Thriller,2024-06-23,1
 13599,29,Estandar,1061.3,Uruguay,Crimen,2025-02-03,2
 13600,31,Estandar,970.1,Argentina,Thriller,2021-01-05,0
@@ -3615,7 +3615,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13613,37,Basico,974.1,Mexico,Documental,2023-02-06,0
 13614,30,Premium,1169.6,Chile,Documental,2023-06-23,0
 13615,33,Estandar,875.2,Chile,Documental,2021-09-02,0
-13616,35,Premium,1126.1,Chile,Thriller,2024-11-07,1
+13616,35,Premium,1126.1,Chile,Thriller,2024-07-11,1
 13617,14,Estandar,825.7,Peru,Comedia,2018-01-11,2
 13618,15,Estandar,294.7,Chile,Comedia,2019-01-17,0
 13619,13,Premium,1126.1,Chile,Romance,2022-02-14,2
@@ -3646,7 +3646,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13644,58,Basico,207.1,Peru,Accion,2019-02-12,5
 13645,56,Basico,646.2,Colombia,Thriller,2025-01-08,1
 13646,26,Estandar,483.6,Mexico,Accion,2022-02-14,0
-13647,30,Basico,1046.3,Brasil,Documental,2018-08-03,0
+13647,30,Basico,1046.3,Brasil,Documental,2018-03-08,0
 13648,30,Estandar,210.4,Brasil,Drama,2019-05-24,0
 13649,38,Basico,467.7,Chile,Crimen,2019-10-10,0
 13650,32,Basico,765.8,Mexico,Thriller,2022-12-13,1
@@ -3671,7 +3671,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13669,30,Basico,441.5,Brasil,Accion,2019-11-09,3
 13670,34,Basico,849.4,Brasil,Crimen,2018-08-01,0
 13671,33,Basico,488.9,Uruguay,Romance,2022-06-12,0
-13672,33,Premium,803.4,Chile,Accion,2025-01-06,1
+13672,33,Premium,803.4,Chile,Accion,2025-06-01,1
 13673,26,Estandar,513.6,Peru,Crimen,2021-06-05,1
 13674,22,Estandar,1271.6,Mexico,Documental,2025-11-04,1
 13675,40,Basico,798.6,Argentina,Drama,2020-08-17,1
@@ -3954,7 +3954,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13952,31,Basico,3628.4,Brasil,Thriller,2025-02-17,1
 13953,36,Estandar,1248.3,Chile,Crimen,2025-10-11,0
 13954,38,Estandar,704.5,Argentina,Accion,2018-02-09,1
-13955,13,Basico,720.8,Mexico,Thriller,2021-10-04,1
+13955,13,Basico,720.8,Mexico,Thriller,2021-04-10,1
 13956,36,Basico,0.0,Uruguay,Crimen,2018-01-06,0
 13957,39,Basico,257.8,Brasil,Romance,2025-05-16,1
 13958,43,Premium,1517.6,Uruguay,Documental,2022-03-22,1
@@ -3981,9 +3981,9 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13979,51,Basico,171.4,Peru,Accion,2024-07-06,1
 13980,40,Premium,3628.4,Chile,Drama,2019-01-27,1
 13981,13,Premium,1245.1,Uruguay,Crimen,2023-09-02,2
-13982,29,Basico,804.5,Chile,Comedia,2019-01-07,0
+13982,29,Basico,804.5,Chile,Comedia,2019-07-01,0
 13983,24,Estandar,995.9,Mexico,Thriller,2025-02-23,0
-13984,57,Basico,532.8,Colombia,Accion,2022-04-06,1
+13984,57,Basico,532.8,Colombia,Accion,2022-06-04,1
 13985,24,Basico,3375.4,Mexico,Thriller,2018-11-03,1
 13986,28,Estandar,451.1,Mexico,Crimen,2022-02-14,2
 13987,24,Premium,909.1,Colombia,Drama,2024-05-14,0
@@ -3992,7 +3992,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 13990,30,Basico,931.5,Colombia,Thriller,2025-06-06,2
 13991,39,Basico,411.9,Brasil,Accion,2022-02-14,3
 13992,36,Basico,428.2,Colombia,Romance,2020-08-27,0
-13993,24,Premium,1119.3,Uruguay,Comedia,2021-04-09,0
+13993,24,Premium,1119.3,Uruguay,Comedia,2021-09-04,0
 13994,28,Premium,1128.4,Colombia,Comedia,2020-12-05,0
 13995,14,Basico,780.8,Mexico,Crimen,2021-07-14,0
 13996,28,Premium,1408.4,Colombia,Documental,2022-05-29,1
@@ -4043,7 +4043,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14041,34,Estandar,334.3,Brasil,Thriller,2018-07-20,1
 14042,48,Basico,678.5,Brasil,Thriller,2025-08-05,1
 14043,21,Basico,51.6,Chile,Documental,2021-05-09,0
-14044,39,Estandar,970.3,Chile,Documental,2020-01-12,0
+14044,39,Estandar,970.3,Chile,Documental,2020-12-01,0
 14045,55,Estandar,1096.8,Mexico,Drama,2022-02-14,1
 14046,47,Premium,1220.1,Brasil,Thriller,2022-02-14,1
 14047,28,Estandar,1085.2,Mexico,Documental,2022-07-15,0
@@ -4052,7 +4052,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14050,51,Basico,857.9,Uruguay,Documental,2024-03-03,1
 14051,39,Estandar,1694.6,Argentina,Documental,2020-10-20,3
 14052,44,Estandar,1237.5,Chile,Crimen,2019-01-23,0
-14053,19,Premium,1134.8,Colombia,Drama,2023-08-03,2
+14053,19,Premium,1134.8,Colombia,Drama,2023-03-08,2
 14054,43,Estandar,1131.5,Chile,Drama,2019-02-22,0
 14055,29,Basico,121.6,Argentina,Drama,2019-07-27,0
 14056,29,Basico,1199.3,Colombia,Romance,2019-05-13,0
@@ -4081,7 +4081,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14079,48,Premium,833.0,Chile,Documental,2021-09-20,1
 14080,17,Premium,1057.1,Mexico,Thriller,2019-05-17,2
 14081,22,Estandar,713.4,Chile,Thriller,2018-06-24,0
-14082,33,Basico,578.3,Colombia,Romance,2023-04-03,0
+14082,33,Basico,578.3,Colombia,Romance,2023-03-04,0
 14083,45,Estandar,768.6,Peru,Thriller,2018-07-27,2
 14084,41,Estandar,919.6,Uruguay,Comedia,2019-11-20,0
 14085,33,Basico,384.5,Argentina,Documental,2024-06-08,1
@@ -4136,7 +4136,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14134,32,Basico,0.0,Chile,Drama,2021-08-10,3
 14135,33,Basico,134.9,Colombia,Comedia,2022-05-10,1
 14136,26,Basico,622.9,Peru,Comedia,2021-01-12,0
-14137,44,Basico,557.4,Colombia,Thriller,2020-01-07,0
+14137,44,Basico,557.4,Colombia,Thriller,2020-07-01,0
 14138,30,Estandar,1192.0,Argentina,Thriller,2022-02-14,2
 14139,34,Estandar,466.8,Colombia,Romance,2021-07-30,0
 14140,30,Basico,729.5,Argentina,Comedia,2024-09-11,0
@@ -4262,14 +4262,14 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14260,40,Estandar,2880.5,Uruguay,Accion,2018-11-15,0
 14261,36,Basico,607.4,Peru,Romance,2020-09-01,1
 14262,29,Basico,380.5,Peru,Documental,2021-11-21,1
-14263,24,Basico,558.1,Argentina,Comedia,2021-01-08,0
+14263,24,Basico,558.1,Argentina,Comedia,2021-08-01,0
 14264,32,Basico,369.9,Uruguay,Documental,2019-11-19,1
 14265,25,Estandar,250.7,Brasil,Crimen,2025-02-18,0
 14266,34,Basico,300.5,Mexico,Documental,2018-12-30,1
 14267,20,Estandar,1265.2,Brasil,Documental,2025-12-13,0
 14268,18,Basico,1035.6,Brasil,Drama,2025-07-07,0
 14269,25,Estandar,1096.3,Argentina,Thriller,2025-03-02,0
-14270,23,Estandar,1177.3,Colombia,Romance,2021-07-10,0
+14270,23,Estandar,1177.3,Colombia,Romance,2021-10-07,0
 14271,33,Basico,253.8,Peru,Comedia,2023-01-04,2
 14272,32,Basico,1127.7,Peru,Documental,2018-02-16,1
 14273,49,Basico,1001.6,Mexico,Accion,2020-12-22,1
@@ -4322,7 +4322,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14320,47,Estandar,1116.9,Peru,Accion,2025-11-25,3
 14321,20,Premium,998.6,Peru,Comedia,2018-05-07,0
 14322,45,Basico,931.1,Mexico,Accion,2022-11-02,0
-14323,32,Premium,1444.5,Brasil,Comedia,2025-01-05,1
+14323,32,Premium,1444.5,Brasil,Comedia,2025-05-01,1
 14324,46,Premium,3628.4,Mexico,Drama,2019-11-07,1
 14325,35,Basico,217.3,Peru,Comedia,2024-10-23,0
 14326,34,Estandar,551.3,Peru,Documental,2022-11-14,2
@@ -4534,7 +4534,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14532,21,Basico,963.0,Argentina,Crimen,2021-06-28,2
 14533,33,Basico,832.7,Uruguay,Accion,2025-12-16,2
 14534,27,Estandar,589.5,Mexico,Crimen,2023-09-07,0
-14535,38,Estandar,1364.9,Mexico,Thriller,2022-07-11,1
+14535,38,Estandar,1364.9,Mexico,Thriller,2022-11-07,1
 14536,48,Premium,743.4,Uruguay,Comedia,2019-07-10,1
 14537,18,Basico,453.3,Uruguay,Drama,2023-11-18,1
 14538,36,Basico,728.1,Peru,Comedia,2024-05-18,1
@@ -4560,7 +4560,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14558,16,Basico,111.6,Brasil,Romance,2025-08-22,0
 14559,34,Estandar,900.2,Brasil,Thriller,2022-02-14,2
 14560,33,Premium,911.2,Mexico,Accion,2020-09-17,1
-14561,21,Basico,199.6,Uruguay,Drama,2022-03-06,0
+14561,21,Basico,199.6,Uruguay,Drama,2022-06-03,0
 14562,27,Premium,1484.1,Uruguay,Drama,2023-06-26,0
 14563,27,Basico,685.5,Chile,Documental,2024-08-30,0
 14564,30,Estandar,1190.6,Mexico,Accion,2023-01-02,1
@@ -4602,11 +4602,11 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14600,32,Basico,507.1,Colombia,Romance,2020-07-05,0
 14601,31,Estandar,563.2,Peru,Accion,2020-10-30,0
 14602,40,Estandar,618.3,Mexico,Comedia,2024-10-27,0
-14603,31,Basico,392.5,Chile,Thriller,2021-05-06,0
+14603,31,Basico,392.5,Chile,Thriller,2021-06-05,0
 14604,24,Basico,431.3,Brasil,Crimen,2025-12-29,2
 14605,17,Basico,766.5,Uruguay,Romance,2025-12-15,0
 14606,58,Estandar,570.1,Peru,Documental,2025-03-17,0
-14607,30,Premium,1463.5,Argentina,Comedia,2021-02-01,1
+14607,30,Premium,1463.5,Argentina,Comedia,2021-01-02,1
 14608,40,Basico,545.3,Colombia,Accion,2022-10-02,0
 14609,48,Estandar,296.7,Colombia,Documental,2022-03-23,1
 14610,13,Estandar,833.9,Peru,Documental,2021-11-29,0
@@ -4663,7 +4663,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14661,39,Premium,1399.7,Mexico,Documental,2020-11-28,1
 14662,34,Estandar,1269.8,Brasil,Thriller,2022-02-14,1
 14663,32,Premium,1264.5,Argentina,Crimen,2022-07-16,3
-14664,38,Estandar,531.7,Argentina,Crimen,2022-05-10,1
+14664,38,Estandar,531.7,Argentina,Crimen,2022-10-05,1
 14665,37,Estandar,1172.4,Brasil,Accion,2018-05-25,0
 14666,56,Basico,285.2,Peru,Documental,2024-07-16,0
 14667,23,Estandar,491.8,Brasil,Thriller,2025-12-10,1
@@ -4720,7 +4720,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14718,35,Premium,593.4,Colombia,Comedia,2019-05-06,0
 14719,32,Estandar,902.0,Mexico,Drama,2025-08-20,1
 14720,32,Estandar,1185.3,Uruguay,Thriller,2022-04-13,0
-14721,22,Estandar,591.2,Mexico,Comedia,2023-12-11,1
+14721,22,Estandar,591.2,Mexico,Comedia,2023-11-12,1
 14722,33,Basico,514.5,Colombia,Thriller,2021-05-07,2
 14723,31,Basico,323.4,Chile,Comedia,2022-08-20,0
 14724,39,Basico,131.9,Colombia,Accion,2018-08-10,2
@@ -4813,7 +4813,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14811,24,Basico,660.5,Mexico,Comedia,2023-08-29,0
 14812,20,Basico,278.4,Mexico,Drama,2019-11-24,0
 14813,32,Estandar,926.9,Brasil,Drama,2019-05-20,0
-14814,39,Basico,492.0,Uruguay,Drama,2022-02-10,1
+14814,39,Basico,492.0,Uruguay,Drama,2022-10-02,1
 14815,31,Basico,710.8,Peru,Drama,2025-12-22,0
 14816,36,Basico,301.7,Brasil,Crimen,2025-04-18,0
 14817,49,Basico,850.0,Uruguay,Documental,2018-06-03,0
@@ -4931,7 +4931,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14929,46,Estandar,947.3,Peru,Thriller,2022-03-07,3
 14930,13,Estandar,3628.4,Mexico,Thriller,2021-11-04,1
 14931,53,Premium,504.5,Chile,Documental,2020-01-20,0
-14932,48,Estandar,199.9,Argentina,Romance,2019-12-04,1
+14932,48,Estandar,199.9,Argentina,Romance,2019-04-12,1
 14933,51,Basico,815.1,Uruguay,Documental,2022-02-14,2
 14934,30,Basico,342.2,Chile,Thriller,2022-06-28,0
 14935,42,Premium,994.8,Peru,Accion,2023-02-13,2
@@ -4999,7 +4999,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 14997,47,Premium,1039.2,Argentina,Accion,2019-09-01,0
 14998,26,Premium,769.2,Mexico,Thriller,2022-02-14,2
 14999,40,Estandar,985.3,Colombia,Romance,2024-11-15,1
-15000,32,Estandar,549.2,Mexico,Thriller,2018-12-08,1
+15000,32,Estandar,549.2,Mexico,Thriller,2018-08-12,1
 15001,25,Basico,246.3,Argentina,Comedia,2018-02-17,0
 15002,22,Premium,1001.8,Argentina,Accion,2025-03-20,0
 15003,36,Estandar,3628.4,Mexico,Documental,2019-10-05,0
@@ -5113,7 +5113,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15111,49,Estandar,618.3,Chile,Accion,2023-12-13,3
 15112,45,Basico,1038.3,Uruguay,Comedia,2018-07-18,1
 15113,21,Estandar,760.5,Mexico,Thriller,2024-03-16,0
-15114,38,Premium,1012.4,Mexico,Drama,2022-11-08,1
+15114,38,Premium,1012.4,Mexico,Drama,2022-08-11,1
 15115,56,Estandar,3628.4,Chile,Accion,2024-07-24,1
 15116,26,Basico,611.1,Mexico,Romance,2023-06-02,0
 15117,37,Basico,189.5,Uruguay,Thriller,2023-09-14,3
@@ -5127,7 +5127,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15125,33,Premium,702.9,Chile,Comedia,2025-05-17,1
 15126,38,Basico,784.2,Chile,Thriller,2024-09-25,0
 15127,36,Premium,1345.7,Chile,Documental,2024-10-18,1
-15128,28,Premium,1026.1,Chile,Thriller,2021-11-08,0
+15128,28,Premium,1026.1,Chile,Thriller,2021-08-11,0
 15129,35,Estandar,1166.8,Uruguay,Crimen,2023-08-27,1
 15130,44,Basico,951.1,Chile,Documental,2022-04-25,0
 15131,36,Premium,878.3,Mexico,Accion,2022-09-11,1
@@ -5463,7 +5463,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15461,39,Estandar,846.9,Mexico,Thriller,2024-02-27,0
 15462,38,Premium,1275.6,Chile,Documental,2023-03-05,2
 15463,19,Basico,567.6,Peru,Thriller,2025-03-25,0
-15464,22,Premium,1288.1,Mexico,Accion,2024-03-01,0
+15464,22,Premium,1288.1,Mexico,Accion,2024-01-03,0
 15465,38,Basico,755.4,Colombia,Comedia,2018-10-27,1
 15466,27,Basico,1059.8,Mexico,Drama,2021-04-05,2
 15467,31,Premium,971.5,Chile,Crimen,2025-07-14,1
@@ -5513,7 +5513,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15511,31,Estandar,3628.4,Uruguay,Thriller,2025-08-15,0
 15512,24,Basico,0.0,Brasil,Drama,2021-09-20,0
 15513,24,Estandar,811.0,Mexico,Accion,2023-05-20,0
-15514,59,Premium,1232.2,Colombia,Accion,2023-11-03,1
+15514,59,Premium,1232.2,Colombia,Accion,2023-03-11,1
 15515,13,Basico,468.4,Brasil,Comedia,2022-12-30,0
 15516,31,Premium,1103.2,Uruguay,Crimen,2022-01-09,2
 15517,54,Basico,539.4,Chile,Crimen,2021-06-05,1
@@ -5558,7 +5558,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15556,26,Premium,1086.2,Brasil,Comedia,2023-03-19,0
 15557,72,Premium,915.7,Peru,Crimen,2023-08-15,0
 15558,51,Estandar,504.7,Chile,Comedia,2023-09-22,1
-15559,47,Basico,704.2,Peru,Thriller,2019-06-01,0
+15559,47,Basico,704.2,Peru,Thriller,2019-01-06,0
 15560,41,Basico,741.8,Chile,Thriller,2022-06-14,0
 15561,45,Basico,1030.3,Peru,Romance,2022-01-30,1
 15562,18,Basico,731.5,Argentina,Comedia,2023-08-19,2
@@ -5657,7 +5657,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15655,30,Basico,409.6,Colombia,Documental,2024-08-16,0
 15656,23,Estandar,879.8,Argentina,Thriller,2019-10-23,0
 15657,49,Estandar,637.8,Brasil,Accion,2025-04-05,1
-15658,38,Estandar,518.7,Mexico,Accion,2022-08-11,1
+15658,38,Estandar,518.7,Mexico,Accion,2022-11-08,1
 15659,17,Basico,760.8,Chile,Drama,2018-04-02,0
 15660,49,Premium,1316.4,Peru,Accion,2020-09-25,0
 15661,39,Estandar,898.8,Chile,Romance,2018-06-26,0
@@ -5712,8 +5712,8 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15710,38,Basico,1080.4,Mexico,Drama,2022-02-14,0
 15711,28,Premium,1184.4,Mexico,Documental,2019-06-26,0
 15712,43,Premium,784.2,Colombia,Crimen,2019-03-21,2
-15713,22,Premium,1076.3,Uruguay,Romance,2018-03-09,1
-15714,38,Premium,856.4,Mexico,Thriller,2020-08-04,1
+15713,22,Premium,1076.3,Uruguay,Romance,2018-09-03,1
+15714,38,Premium,856.4,Mexico,Thriller,2020-04-08,1
 15715,51,Basico,870.0,Brasil,Documental,2023-11-12,0
 15716,45,Basico,293.5,Colombia,Drama,2022-02-14,2
 15717,24,Basico,557.4,Chile,Comedia,2025-09-04,3
@@ -5735,7 +5735,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15733,31,Premium,735.6,Brasil,Crimen,2019-06-18,0
 15734,15,Estandar,832.2,Colombia,Accion,2024-10-07,1
 15735,19,Premium,722.8,Argentina,Comedia,2024-01-18,2
-15736,42,Basico,354.6,Uruguay,Accion,2018-01-05,0
+15736,42,Basico,354.6,Uruguay,Accion,2018-05-01,0
 15737,21,Estandar,826.1,Colombia,Drama,2025-08-11,1
 15738,26,Basico,1233.0,Colombia,Comedia,2025-04-13,0
 15739,13,Estandar,1290.1,Chile,Romance,2022-11-03,0
@@ -5754,7 +5754,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15752,34,Basico,723.3,Uruguay,Thriller,2025-10-24,0
 15753,39,Basico,1068.4,Argentina,Drama,2024-06-17,1
 15754,38,Basico,431.2,Uruguay,Comedia,2019-02-05,1
-15755,38,Premium,1364.2,Mexico,Crimen,2022-10-09,2
+15755,38,Premium,1364.2,Mexico,Crimen,2022-09-10,2
 15756,42,Estandar,880.8,Peru,Accion,2019-07-03,0
 15757,43,Basico,848.2,Peru,Drama,2020-11-08,0
 15758,24,Estandar,1065.3,Colombia,Romance,2023-05-09,3
@@ -5850,14 +5850,14 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15848,40,Basico,295.6,Argentina,Accion,2022-04-24,0
 15849,46,Basico,623.7,Mexico,Romance,2022-06-30,1
 15850,29,Estandar,1174.6,Chile,Drama,2024-11-19,0
-15851,63,Basico,266.4,Argentina,Thriller,2025-05-11,1
+15851,63,Basico,266.4,Argentina,Thriller,2025-11-05,1
 15852,24,Premium,1234.8,Argentina,Thriller,2023-11-05,5
 15853,32,Premium,1123.6,Peru,Romance,2021-03-19,1
 15854,48,Estandar,644.9,Mexico,Comedia,2025-12-24,2
 15855,13,Basico,0.0,Mexico,Romance,2024-09-13,0
 15856,32,Basico,247.7,Colombia,Accion,2018-08-24,0
 15857,37,Estandar,740.1,Argentina,Comedia,2019-12-19,0
-15858,46,Basico,519.4,Uruguay,Crimen,2025-03-07,0
+15858,46,Basico,519.4,Uruguay,Crimen,2025-07-03,0
 15859,28,Premium,1303.1,Argentina,Thriller,2023-07-18,1
 15860,48,Estandar,886.3,Chile,Romance,2022-12-04,1
 15861,59,Premium,1101.0,Peru,Documental,2018-02-13,1
@@ -5877,7 +5877,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15875,53,Estandar,791.9,Mexico,Drama,2025-07-23,0
 15876,40,Basico,952.2,Argentina,Comedia,2018-05-28,1
 15877,34,Basico,539.6,Brasil,Accion,2022-01-13,0
-15878,38,Premium,999.9,Argentina,Comedia,2020-09-06,0
+15878,38,Premium,999.9,Argentina,Comedia,2020-06-09,0
 15879,36,Estandar,1049.5,Peru,Romance,2025-05-06,1
 15880,48,Estandar,565.4,Colombia,Drama,2022-02-14,1
 15881,57,Estandar,975.9,Mexico,Accion,2019-10-07,1
@@ -5965,7 +5965,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15963,37,Premium,1077.4,Uruguay,Thriller,2024-03-21,1
 15964,45,Basico,266.7,Mexico,Thriller,2020-01-02,0
 15965,22,Estandar,1253.0,Uruguay,Thriller,2023-05-06,0
-15966,47,Basico,516.7,Peru,Drama,2021-09-07,1
+15966,47,Basico,516.7,Peru,Drama,2021-07-09,1
 15967,43,Premium,1194.1,Brasil,Crimen,2021-12-19,0
 15968,21,Premium,451.6,Uruguay,Accion,2020-06-14,0
 15969,50,Estandar,1118.6,Argentina,Drama,2024-06-07,0
@@ -6000,7 +6000,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 15998,35,Estandar,683.1,Argentina,Drama,2024-12-17,2
 15999,44,Basico,680.8,Mexico,Documental,2021-07-15,0
 16000,32,Basico,1196.9,Argentina,Accion,2023-07-10,0
-16001,21,Basico,3628.4,Uruguay,Thriller,2024-06-11,1
+16001,21,Basico,3628.4,Uruguay,Thriller,2024-11-06,1
 16002,20,Basico,712.9,Brasil,Crimen,2021-01-30,5
 16003,34,Estandar,876.8,Brasil,Romance,2023-07-04,0
 16004,45,Estandar,561.5,Colombia,Crimen,2020-01-20,1
@@ -6051,7 +6051,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16049,29,Estandar,879.7,Brasil,Documental,2020-01-24,1
 16050,16,Estandar,1099.9,Peru,Crimen,2023-08-05,1
 16051,28,Estandar,917.5,Colombia,Crimen,2022-10-03,1
-16052,34,Premium,1126.1,Chile,Comedia,2020-05-12,1
+16052,34,Premium,1126.1,Chile,Comedia,2020-12-05,1
 16053,23,Estandar,891.7,Peru,Documental,2022-09-13,1
 16054,51,Premium,636.5,Brasil,Crimen,2025-11-10,1
 16055,33,Basico,429.8,Peru,Thriller,2022-03-05,0
@@ -6298,13 +6298,13 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16296,40,Basico,391.6,Peru,Drama,2019-03-29,0
 16297,39,Basico,601.4,Uruguay,Romance,2025-02-21,0
 16298,40,Estandar,645.8,Brasil,Comedia,2023-02-09,1
-16299,34,Basico,0.0,Argentina,Crimen,2024-12-05,0
+16299,34,Basico,0.0,Argentina,Crimen,2024-05-12,0
 16300,39,Estandar,434.3,Colombia,Documental,2023-01-29,0
 16301,38,Basico,592.7,Peru,Documental,2021-01-19,1
 16302,30,Basico,1179.2,Peru,Documental,2025-11-09,0
 16303,46,Basico,751.7,Uruguay,Romance,2024-12-25,1
 16304,30,Basico,206.7,Peru,Documental,2023-07-09,2
-16305,22,Estandar,542.2,Peru,Comedia,2020-02-09,3
+16305,22,Estandar,542.2,Peru,Comedia,2020-09-02,3
 16306,37,Basico,170.4,Peru,Thriller,2021-08-06,0
 16307,32,Basico,124.5,Argentina,Accion,2018-03-21,3
 16308,26,Estandar,732.5,Uruguay,Comedia,2019-09-16,0
@@ -6401,8 +6401,8 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16399,14,Basico,686.3,Argentina,Accion,2022-03-02,1
 16400,34,Basico,1192.8,Mexico,Drama,2019-01-02,1
 16401,18,Basico,720.9,Mexico,Drama,2020-10-15,0
-16402,46,Basico,1039.3,Colombia,Accion,2019-10-08,1
-16403,58,Premium,1562.9,Chile,Crimen,2023-08-10,0
+16402,46,Basico,1039.3,Colombia,Accion,2019-08-10,1
+16403,58,Premium,1562.9,Chile,Crimen,2023-10-08,0
 16404,30,Basico,656.7,Colombia,Crimen,2019-01-10,1
 16405,19,Basico,847.1,Brasil,Drama,2025-09-10,1
 16406,13,Premium,1145.9,Uruguay,Crimen,2024-12-08,2
@@ -6447,7 +6447,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16445,55,Basico,580.8,Argentina,Thriller,2021-11-25,1
 16446,33,Estandar,856.6,Chile,Drama,2021-08-18,0
 16447,15,Estandar,1198.6,Colombia,Comedia,2023-04-03,0
-16448,23,Premium,1097.5,Brasil,Comedia,2021-02-01,1
+16448,23,Premium,1097.5,Brasil,Comedia,2021-01-02,1
 16449,32,Estandar,1026.3,Uruguay,Documental,2022-02-14,0
 16450,58,Basico,1152.6,Uruguay,Drama,2024-03-21,0
 16451,36,Estandar,940.3,Chile,Thriller,2019-10-19,1
@@ -6470,7 +6470,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16468,55,Estandar,1014.4,Brasil,Crimen,2022-01-31,1
 16469,29,Estandar,1079.6,Brasil,Documental,2022-02-14,2
 16470,50,Premium,867.6,Mexico,Accion,2020-09-05,1
-16471,13,Basico,7.2,Chile,Romance,2021-06-08,2
+16471,13,Basico,7.2,Chile,Romance,2021-08-06,2
 16472,13,Estandar,524.3,Brasil,Romance,2018-09-17,0
 16473,20,Basico,523.1,Peru,Accion,2025-05-20,0
 16474,35,Estandar,985.8,Brasil,Crimen,2024-01-17,0
@@ -6519,7 +6519,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16517,22,Basico,209.2,Uruguay,Romance,2018-10-18,2
 16518,41,Basico,737.1,Mexico,Thriller,2022-02-14,2
 16519,39,Estandar,1225.4,Brasil,Accion,2020-05-04,0
-16520,45,Estandar,1102.5,Uruguay,Thriller,2025-05-09,1
+16520,45,Estandar,1102.5,Uruguay,Thriller,2025-09-05,1
 16521,30,Estandar,840.6,Chile,Crimen,2023-07-06,1
 16522,17,Estandar,340.5,Mexico,Comedia,2018-11-24,1
 16523,34,Estandar,1280.5,Brasil,Drama,2023-04-02,1
@@ -6567,7 +6567,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16565,33,Basico,737.5,Colombia,Romance,2022-10-16,0
 16566,13,Premium,1115.0,Argentina,Thriller,2019-03-03,1
 16567,21,Premium,1481.9,Mexico,Documental,2019-11-15,0
-16568,42,Basico,143.9,Argentina,Documental,2020-09-01,2
+16568,42,Basico,143.9,Argentina,Documental,2020-01-09,2
 16569,58,Premium,1293.3,Argentina,Accion,2024-03-02,0
 16570,31,Basico,927.9,Mexico,Accion,2022-07-03,4
 16571,55,Basico,595.8,Brasil,Thriller,2023-08-30,2
@@ -6627,7 +6627,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16625,18,Estandar,934.9,Peru,Drama,2019-10-02,0
 16626,25,Basico,920.3,Brasil,Thriller,2019-07-21,0
 16627,33,Premium,1023.5,Argentina,Thriller,2020-12-21,0
-16628,49,Estandar,3628.4,Brasil,Comedia,2022-12-02,0
+16628,49,Estandar,3628.4,Brasil,Comedia,2022-02-12,0
 16629,40,Estandar,734.9,Brasil,Comedia,2024-07-12,1
 16630,13,Basico,383.4,Chile,Drama,2020-10-20,0
 16631,39,Estandar,754.4,Mexico,Accion,2020-08-12,0
@@ -6689,7 +6689,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16687,34,Premium,1370.5,Peru,Comedia,2023-08-30,1
 16688,15,Basico,513.5,Brasil,Drama,2019-01-04,0
 16689,45,Basico,498.6,Peru,Documental,2020-06-28,1
-16690,58,Basico,222.0,Colombia,Accion,2022-05-11,3
+16690,58,Basico,222.0,Colombia,Accion,2022-11-05,3
 16691,13,Basico,3506.7,Colombia,Documental,2021-04-01,0
 16692,25,Estandar,1218.2,Brasil,Crimen,2022-06-04,2
 16693,55,Basico,402.6,Colombia,Crimen,2019-08-30,1
@@ -6781,7 +6781,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16779,23,Basico,1055.4,Mexico,Drama,2024-02-26,2
 16780,13,Estandar,719.5,Chile,Documental,2023-06-02,1
 16781,41,Premium,1119.3,Uruguay,Accion,2024-12-26,1
-16782,20,Basico,3628.4,Colombia,Accion,2019-08-02,2
+16782,20,Basico,3628.4,Colombia,Accion,2019-02-08,2
 16783,44,Premium,894.7,Chile,Thriller,2025-10-18,1
 16784,37,Basico,792.8,Argentina,Thriller,2025-11-02,1
 16785,29,Estandar,834.9,Peru,Thriller,2025-06-30,1
@@ -6793,7 +6793,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16791,30,Basico,529.3,Chile,Crimen,2022-02-14,2
 16792,46,Premium,807.9,Colombia,Accion,2020-11-12,1
 16793,25,Basico,475.7,Mexico,Accion,2019-11-29,0
-16794,31,Basico,625.4,Brasil,Documental,2018-09-04,0
+16794,31,Basico,625.4,Brasil,Documental,2018-04-09,0
 16795,18,Premium,924.8,Colombia,Romance,2021-03-09,0
 16796,17,Basico,506.0,Brasil,Romance,2020-04-02,0
 16797,36,Basico,1075.4,Colombia,Comedia,2025-10-23,0
@@ -6950,7 +6950,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 16948,35,Basico,888.5,Mexico,Comedia,2023-07-06,1
 16949,36,Premium,1292.0,Colombia,Romance,2023-04-25,0
 16950,28,Estandar,820.5,Mexico,Crimen,2019-07-18,3
-16951,42,Estandar,3628.4,Colombia,Documental,2019-11-02,1
+16951,42,Estandar,3628.4,Colombia,Documental,2019-02-11,1
 16952,23,Premium,1371.3,Chile,Crimen,2020-03-02,0
 16953,36,Basico,312.2,Brasil,Thriller,2020-07-15,2
 16954,37,Estandar,307.7,Argentina,Documental,2018-05-13,0
@@ -7036,7 +7036,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17034,41,Basico,415.4,Colombia,Comedia,2023-02-02,0
 17035,24,Estandar,1034.9,Chile,Romance,2024-08-14,0
 17036,17,Estandar,600.0,Argentina,Thriller,2025-12-28,0
-17037,21,Basico,880.1,Brasil,Comedia,2020-07-04,0
+17037,21,Basico,880.1,Brasil,Comedia,2020-04-07,0
 17038,37,Premium,668.8,Colombia,Thriller,2023-02-06,1
 17039,25,Estandar,655.5,Peru,Drama,2019-01-05,1
 17040,51,Estandar,530.1,Colombia,Romance,2020-10-21,0
@@ -7130,7 +7130,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17128,41,Premium,1298.5,Uruguay,Thriller,2018-12-26,1
 17129,14,Estandar,1221.9,Colombia,Documental,2018-07-20,0
 17130,38,Estandar,905.2,Colombia,Thriller,2019-03-23,1
-17131,32,Basico,3628.4,Mexico,Accion,2022-04-09,1
+17131,32,Basico,3628.4,Mexico,Accion,2022-09-04,1
 17132,18,Basico,615.1,Argentina,Comedia,2020-01-01,0
 17133,34,Basico,1002.4,Colombia,Accion,2019-10-23,0
 17134,26,Estandar,958.0,Brasil,Documental,2025-07-15,0
@@ -7233,7 +7233,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17231,45,Premium,844.5,Uruguay,Documental,2021-08-19,0
 17232,40,Basico,716.3,Brasil,Documental,2018-01-26,0
 17233,49,Premium,934.1,Mexico,Drama,2019-04-12,1
-17234,38,Basico,521.1,Peru,Thriller,2025-10-09,1
+17234,38,Basico,521.1,Peru,Thriller,2025-09-10,1
 17235,36,Estandar,1138.3,Peru,Thriller,2021-09-27,0
 17236,13,Basico,796.2,Brasil,Drama,2021-10-30,2
 17237,30,Estandar,983.1,Brasil,Thriller,2022-06-11,1
@@ -7255,7 +7255,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17253,16,Premium,1477.3,Chile,Drama,2025-01-13,2
 17254,26,Estandar,569.4,Argentina,Accion,2023-03-02,0
 17255,52,Basico,439.4,Chile,Romance,2024-01-09,0
-17256,33,Estandar,542.5,Brasil,Comedia,2021-04-10,3
+17256,33,Estandar,542.5,Brasil,Comedia,2021-10-04,3
 17257,31,Estandar,132.1,Uruguay,Romance,2023-03-10,1
 17258,24,Estandar,762.1,Mexico,Comedia,2022-02-14,3
 17259,36,Estandar,806.7,Brasil,Documental,2018-08-18,1
@@ -7313,7 +7313,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17311,29,Premium,1249.4,Argentina,Crimen,2022-02-14,0
 17312,43,Estandar,785.7,Brasil,Accion,2018-04-13,2
 17313,33,Basico,46.6,Peru,Crimen,2023-05-31,2
-17314,47,Estandar,801.0,Brasil,Accion,2023-08-11,0
+17314,47,Estandar,801.0,Brasil,Accion,2023-11-08,0
 17315,40,Estandar,1432.9,Argentina,Accion,2019-09-24,1
 17316,16,Estandar,825.6,Brasil,Drama,2020-02-19,1
 17317,15,Estandar,1380.2,Colombia,Drama,2021-10-25,0
@@ -7447,7 +7447,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17445,24,Premium,1085.7,Colombia,Romance,2023-06-20,3
 17446,34,Basico,232.8,Peru,Romance,2018-05-04,2
 17447,19,Basico,498.8,Mexico,Comedia,2018-09-25,3
-17448,26,Estandar,662.9,Brasil,Thriller,2023-01-05,0
+17448,26,Estandar,662.9,Brasil,Thriller,2023-05-01,0
 17449,13,Basico,977.2,Chile,Romance,2019-04-08,1
 17450,32,Premium,641.4,Uruguay,Thriller,2021-12-10,0
 17451,31,Basico,448.0,Colombia,Thriller,2023-05-15,1
@@ -7549,7 +7549,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17547,18,Premium,1316.7,Argentina,Documental,2019-01-01,1
 17548,27,Basico,317.4,Colombia,Comedia,2022-02-14,0
 17549,53,Estandar,826.6,Peru,Romance,2018-02-03,0
-17550,39,Estandar,1277.4,Argentina,Comedia,2024-09-11,1
+17550,39,Estandar,1277.4,Argentina,Comedia,2024-11-09,1
 17551,42,Estandar,942.4,Uruguay,Comedia,2023-09-22,1
 17552,33,Basico,122.8,Peru,Thriller,2022-07-14,0
 17553,13,Premium,1341.7,Peru,Thriller,2019-06-07,1
@@ -7660,7 +7660,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17658,27,Estandar,572.7,Chile,Accion,2025-06-11,0
 17659,51,Basico,773.4,Brasil,Accion,2025-07-02,0
 17660,32,Estandar,1054.2,Mexico,Romance,2018-11-16,1
-17661,30,Estandar,1151.8,Mexico,Accion,2025-09-02,1
+17661,30,Estandar,1151.8,Mexico,Accion,2025-02-09,1
 17662,20,Basico,1039.7,Peru,Comedia,2025-02-08,1
 17663,40,Premium,1272.3,Chile,Romance,2024-01-18,1
 17664,57,Basico,469.4,Mexico,Thriller,2024-07-02,2
@@ -7709,7 +7709,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17707,40,Estandar,701.4,Colombia,Drama,2019-06-27,1
 17708,36,Estandar,3628.4,Chile,Romance,2024-11-27,1
 17709,56,Estandar,683.7,Uruguay,Crimen,2021-02-24,1
-17710,27,Estandar,895.1,Peru,Documental,2021-01-02,0
+17710,27,Estandar,895.1,Peru,Documental,2021-02-01,0
 17711,41,Estandar,1221.1,Mexico,Accion,2020-11-18,1
 17712,46,Basico,1099.2,Argentina,Accion,2018-02-28,1
 17713,26,Basico,860.8,Brasil,Crimen,2019-04-02,0
@@ -7724,7 +7724,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17722,47,Basico,119.8,Mexico,Romance,2020-12-06,2
 17723,34,Basico,398.9,Chile,Accion,2025-11-10,1
 17724,33,Estandar,1353.2,Peru,Thriller,2020-08-25,1
-17725,34,Estandar,746.5,Peru,Romance,2023-10-06,1
+17725,34,Estandar,746.5,Peru,Romance,2023-06-10,1
 17726,13,Basico,177.7,Colombia,Accion,2020-01-11,1
 17727,35,Premium,1142.4,Peru,Drama,2023-12-01,1
 17728,37,Basico,150.1,Uruguay,Drama,2022-02-14,3
@@ -7796,7 +7796,7 @@ user_id,age,subscription_plan,monthly_watch_time_mins,country,favorite_genre,las
 17794,46,Basico,893.6,Brasil,Crimen,2020-09-17,2
 17795,28,Basico,750.4,Chile,Thriller,2025-07-15,2
 17796,41,Estandar,953.3,Chile,Drama,2024-08-08,0
-17797,31,Premium,1119.6,Brasil,Thriller,2020-03-09,1
+17797,31,Premium,1119.6,Brasil,Thriller,2020-09-03,1
 17798,32,Premium,1333.7,Chile,Drama,2023-10-31,1
 17799,45,Estandar,578.3,Colombia,Thriller,2021-10-14,0
 17800,36,Estandar,1021.1,Peru,Documental,2025-08-07,2
